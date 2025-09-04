@@ -1,0 +1,12 @@
+import numpy
+from scipy import stats
+
+heights = [75,73,73,73,73,70,70,69,69,69,68,65]
+
+mean = numpy.mean(heights)
+median = numpy.median(heights)
+mode = stats.mode(heights)
+
+print(f"Mean: {mean}")
+print(f"Median: {median}")
+print(f"Mode: {mode.mode}")
